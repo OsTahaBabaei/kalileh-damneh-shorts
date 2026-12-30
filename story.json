@@ -1,0 +1,591 @@
+{
+  "meta": {
+    "title": "لاک‌پشت و دو مرغابی | گاهی یک لحظه سکوت، جانت را نجات می‌دهد",
+    "series": "قصه‌های کلیله و دمنه",
+    "hashtags": [
+      "#کلیله_و_دمنه",
+      "#قصه_های_کلیله_و_دمنه",
+      "#لاک_پشت_و_دو_مرغابی",
+      "#سکوت",
+      "#پند_و_حکمت"
+    ],
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "targetTotal": 60,
+    "totalRange": [
+      58.5,
+      62
+    ]
+  },
+  "hook": {
+    "text": "یک جمله، جانش را به خطر انداخت!",
+    "lines": [
+      "یک جمله،",
+      "جانش را",
+      "به خطر انداخت!"
+    ],
+    "from": 0,
+    "to": 2
+  },
+  "tts": {
+    "url": "http://127.0.0.1:7788/v1/audio/speech",
+    "voice": "mana",
+    "speed": 1,
+    "minSpeed": 1,
+    "maxSpeed": 1.2,
+    "sampleRate": 22050
+  },
+  "timing": {
+    "lead": 2,
+    "pause": 0.35,
+    "tail": 3
+  },
+  "palette": {
+    "lapis": "#17337c",
+    "lapisDeep": "#0d2057",
+    "lapisLight": "#2b57b3",
+    "gold": "#e8ad35",
+    "goldLight": "#f9db84",
+    "goldDeep": "#b2761b",
+    "terracotta": "#c2532f",
+    "ochre": "#d98e3a",
+    "cream": "#f7e8c8",
+    "turquoise": "#1e8f8b",
+    "turquoiseLight": "#54bdb1",
+    "rose": "#d27b6a",
+    "leaf": "#5f8a4a",
+    "leafDark": "#3d6535",
+    "ink": "#2a1810",
+    "plum": "#7a2e4e"
+  },
+  "music": {
+    "tempo": 76,
+    "rootMidi": 62,
+    "gain": 0.95
+  },
+  "captions": {
+    "bottom": 128,
+    "fontSize": 58,
+    "maxWidth": 960,
+    "lineHeight": 1.55,
+    "fill": "#fff6dc",
+    "stroke": "#1a0f0a"
+  },
+  "sentences": [
+    {
+      "id": "s01",
+      "mood": "calm",
+      "text": "در کنار برکه‌ای زلال، لاک‌پشتی با دو مُرغابی زندگی می‌کرد.",
+      "chunks": [
+        "در کنار برکه‌ای زلال،",
+        "لاک‌پشتی با دو مرغابی",
+        "زندگی می‌کرد."
+      ],
+      "shots": [
+        {
+          "art": "pond_wide",
+          "from": 0,
+          "to": 0.5,
+          "sfx": [
+            {
+              "type": "splash",
+              "at": 0.1,
+              "gain": 0.32
+            }
+          ]
+        },
+        {
+          "art": "pond_intro",
+          "from": 0.5,
+          "to": 1,
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "mood": "calm",
+      "text": "سال‌ها با هم دوست بودند.",
+      "chunks": [
+        "سال‌ها با هم دوست بودند."
+      ],
+      "shots": [
+        {
+          "art": "years_friends",
+          "from": 0,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "sparkle",
+              "at": 0.15,
+              "gain": 0.28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "mood": "sad",
+      "text": "اما یک سال باران نبارید و آب برکه کم و کمتر شد.",
+      "chunks": [
+        "اما یک سال باران نبارید",
+        "و آب برکه کم و کمتر شد."
+      ],
+      "shots": [
+        {
+          "art": "drought_sun",
+          "from": 0,
+          "to": 0.45,
+          "sfx": [
+            {
+              "type": "wind",
+              "from": 0,
+              "to": 1,
+              "gain": 0.22
+            }
+          ]
+        },
+        {
+          "art": "dry_pond_top",
+          "from": 0.45,
+          "to": 1,
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "mood": "sad",
+      "text": "مرغابی‌ها گفتند: ما باید برویم. خداحافظ، دوست عزیز!",
+      "chunks": [
+        "مرغابی‌ها گفتند: ما باید برویم.",
+        "خداحافظ، دوست عزیز!"
+      ],
+      "shots": [
+        {
+          "art": "ducks_decide",
+          "from": 0,
+          "to": 0.45,
+          "sfx": []
+        },
+        {
+          "art": "farewell",
+          "from": 0.45,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "flaps",
+              "from": 0.1,
+              "to": 0.9,
+              "gain": 0.24
+            },
+            {
+              "type": "wind",
+              "from": 0.3,
+              "to": 1,
+              "gain": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "mood": "sad",
+      "text": "لاک‌پشت با غُصه گفت: مرا اینجا تنها نگذارید!",
+      "chunks": [
+        "لاک‌پشت با غصه گفت:",
+        "مرا اینجا تنها نگذارید!"
+      ],
+      "shots": [
+        {
+          "art": "turtle_plea",
+          "from": 0,
+          "to": 0.5,
+          "sfx": []
+        },
+        {
+          "art": "turtle_alone",
+          "from": 0.5,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "wind",
+              "from": 0,
+              "to": 1,
+              "gain": 0.26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "mood": "hope",
+      "text": "مرغابی‌ها فکری کردند و چوبی آوردند.",
+      "chunks": [
+        "مرغابی‌ها فکری کردند",
+        "و چوبی آوردند."
+      ],
+      "shots": [
+        {
+          "art": "ducks_think",
+          "from": 0,
+          "to": 0.42,
+          "sfx": [
+            {
+              "type": "pop",
+              "at": 0.5,
+              "gain": 0.35
+            }
+          ]
+        },
+        {
+          "art": "bring_stick",
+          "from": 0.42,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "flaps",
+              "from": 0.05,
+              "to": 0.85,
+              "gain": 0.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "mood": "hope",
+      "text": "گفتند: میانش را با دَهان بگیر، ما دو سَرش را می‌گیریم.",
+      "chunks": [
+        "گفتند: میانش را با دهان بگیر،",
+        "ما دو سرش را می‌گیریم."
+      ],
+      "shots": [
+        {
+          "art": "plan_top",
+          "from": 0,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "pop",
+              "at": 0.5,
+              "gain": 0.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "mood": "hope",
+      "text": "فقط یک شرط دارد: هر چه شنیدی، دهان باز نکن!",
+      "chunks": [
+        "فقط یک شرط دارد:",
+        "هر چه شنیدی، دهان باز نکن!"
+      ],
+      "shots": [
+        {
+          "art": "rule",
+          "from": 0,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "zip",
+              "at": 0.33,
+              "gain": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "mood": "hope",
+      "text": "لاک‌پشت قول داد و هر سه به آسمان رفتند.",
+      "chunks": [
+        "لاک‌پشت قول داد",
+        "و هر سه به آسمان رفتند."
+      ],
+      "shots": [
+        {
+          "art": "promise",
+          "from": 0,
+          "to": 0.45,
+          "sfx": [
+            {
+              "type": "sparkle",
+              "at": 0.3,
+              "gain": 0.26
+            }
+          ]
+        },
+        {
+          "art": "takeoff",
+          "from": 0.45,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "flaps",
+              "from": 0,
+              "to": 1,
+              "gain": 0.26
+            },
+            {
+              "type": "wind",
+              "from": 0.25,
+              "to": 1,
+              "gain": 0.24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "mood": "lively",
+      "text": "از بالای روستایی گذشتند. مردم فریاد زدند: ببینید! لاک‌پشت پرواز می‌کند!",
+      "chunks": [
+        "از بالای روستایی گذشتند.",
+        "مردم فریاد زدند: ببینید!",
+        "لاک‌پشت پرواز می‌کند!"
+      ],
+      "shots": [
+        {
+          "art": "flight_village",
+          "from": 0,
+          "to": 0.36,
+          "sfx": [
+            {
+              "type": "wind",
+              "from": 0,
+              "to": 1,
+              "gain": 0.28
+            },
+            {
+              "type": "flaps",
+              "from": 0,
+              "to": 1,
+              "gain": 0.22
+            }
+          ]
+        },
+        {
+          "art": "villagers_shout",
+          "from": 0.36,
+          "to": 0.7,
+          "sfx": [
+            {
+              "type": "shout",
+              "at": 0.05,
+              "gain": 0.34
+            }
+          ]
+        },
+        {
+          "art": "turtle_flying_close",
+          "from": 0.7,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "wind",
+              "from": 0,
+              "to": 1,
+              "gain": 0.24
+            },
+            {
+              "type": "flaps",
+              "from": 0,
+              "to": 1,
+              "gain": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "mood": "lively",
+      "text": "لاک‌پشت اول ساکت ماند، اما خنده‌ها بلندتر شد.",
+      "chunks": [
+        "لاک‌پشت اول ساکت ماند،",
+        "اما خنده‌ها بلندتر شد."
+      ],
+      "shots": [
+        {
+          "art": "turtle_silent",
+          "from": 0,
+          "to": 0.5,
+          "sfx": [
+            {
+              "type": "laugh_small",
+              "from": 0.35,
+              "to": 1,
+              "gain": 0.36
+            },
+            {
+              "type": "wind",
+              "from": 0,
+              "to": 1,
+              "gain": 0.18
+            }
+          ]
+        },
+        {
+          "art": "laughter_loud",
+          "from": 0.5,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "laugh_big",
+              "from": 0,
+              "to": 1,
+              "gain": 0.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "mood": "tense",
+      "text": "طاقت نیاورد و خواست بگوید: تا کور شود هر آن‌که نتواند دید!",
+      "chunks": [
+        "طاقت نیاورد و خواست بگوید:",
+        "تا کور شود هر آن‌که نتواند دید!"
+      ],
+      "shots": [
+        {
+          "art": "turtle_angry",
+          "from": 0,
+          "to": 0.42,
+          "sfx": [
+            {
+              "type": "laugh_small",
+              "from": 0,
+              "to": 0.7,
+              "gain": 0.24
+            }
+          ]
+        },
+        {
+          "art": "turtle_shouts",
+          "from": 0.42,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "whoosh",
+              "at": 0,
+              "gain": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "mood": "tense",
+      "text": "دهان که باز کرد... از آن بالا اُفتاد!",
+      "chunks": [
+        "دهان که باز کرد...",
+        "از آن بالا افتاد!"
+      ],
+      "shots": [
+        {
+          "art": "fall",
+          "from": 0,
+          "to": 0.56,
+          "sfx": [
+            {
+              "type": "wind",
+              "from": 0,
+              "to": 1,
+              "gain": 0.34
+            },
+            {
+              "type": "whistle",
+              "from": 0.05,
+              "to": 0.98,
+              "gain": 0.5
+            }
+          ]
+        },
+        {
+          "art": "landing",
+          "from": 0.56,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "thud",
+              "at": 0.1,
+              "gain": 0.62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "mood": "sad",
+      "text": "مرغابی‌ها گفتند: کاش پند ما را گوش می‌کردی.",
+      "chunks": [
+        "مرغابی‌ها گفتند:",
+        "کاش پند ما را گوش می‌کردی."
+      ],
+      "shots": [
+        {
+          "art": "ducks_regret",
+          "from": 0,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "wind",
+              "from": 0,
+              "to": 1,
+              "gain": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "mood": "final",
+      "text": "گاهی یک لحظه سُکوت، جانت را نجات می‌دهد.",
+      "chunks": [
+        "گاهی یک لحظه سکوت،",
+        "جانت را نجات می‌دهد."
+      ],
+      "shots": [
+        {
+          "art": "message",
+          "from": 0,
+          "to": 0.5,
+          "sfx": [
+            {
+              "type": "sparkle",
+              "at": 0.1,
+              "gain": 0.22
+            }
+          ]
+        },
+        {
+          "art": "message_end",
+          "from": 0.5,
+          "to": 1,
+          "sfx": [
+            {
+              "type": "sparkle",
+              "at": 0.12,
+              "gain": 0.2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
